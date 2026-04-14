@@ -46,7 +46,7 @@ export class BarChart implements ComponentFramework.StandardControl<IInputs, IOu
         datasets: [{
           data: chartData.map(d => d.value),
           backgroundColor: chartData.map(d => d.color),
-          borderRadius: 4,
+          borderRadius: 20,
           borderSkipped: false,
         }],
       },
