@@ -1,0 +1,8 @@
+[
+  { "label": "Finance", "value": 87, "color": "#a8d8a8" },
+  { "label": "Leadership", "value": 79, "color": "#6eb5ff" },
+  { "label": "Accounting", "value": 72, "color": "#f4a261" },
+  { "label": "Technology", "value": 61, "color": "#9b72cf" },
+  { "label": "Analytics", "value": 45, "color": "#e06c8a" },
+  { "label": "Commercial", "value": 38, "color": "#a8d8a8" }
+]

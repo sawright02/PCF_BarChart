@@ -1,0 +1,10 @@
+{
+    "extends": "./node_modules/pcf-scripts/tsconfig_base.json",
+    "compilerOptions": {
+        "typeRoots": ["node_modules/@types"]
+    },
+    "files": [
+        "BarChart/index.ts",
+        "node_modules/@types/powerapps-component-framework/componentframework.d.ts"
+    ]
+}
